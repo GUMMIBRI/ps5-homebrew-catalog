@@ -6,10 +6,10 @@
   "description": "Bring your own North American discs. Put disc1.bin and disc2.bin in PPSA77022/parasite-eve-data/discs. Press L3+R3 for settings and L1/R1 to switch tabs. Preserve the user folder when updating.",
   "license": "Unlicensed",
   "author": "GUMMIBRI",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "source_repo": "https://github.com/GUMMIBRI/parasite-eve-ps5",
-  "artifact_url": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.1/Parasite-Eve-PS5-v1.3.1.zip",
-  "sha256": "7e3a812e500f161bf8274391bb041b63d689ca0fba6b0b4c4b2019d33d8b9e16",
+  "artifact_url": "https://github.com/GUMMIBRI/parasite-eve-ps5/releases/download/v1.3.2/Parasite-Eve-PS5-v1.3.2.zip",
+  "sha256": "3b2a67d514001426ebce99e39666ee8cd6999fd8a1a8da2d4fc395a7a84b81c5",
   "icon_url": null,
   "icon_member": "PPSA77022/sce_sys/icon0.png"
 }
